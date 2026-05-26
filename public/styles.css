@@ -1,0 +1,284 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f7fb;
+  --panel: #ffffff;
+  --text: #172033;
+  --muted: #65738a;
+  --line: #d9e2ef;
+  --primary: #0e7c86;
+  --primary-dark: #0a626a;
+  --danger: #b42318;
+  --success: #147a3f;
+  --warning: #946200;
+  --info: #2662a8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px clamp(20px, 5vw, 72px);
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  font-weight: 800;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+nav a,
+.link-button {
+  color: var(--muted);
+  font: inherit;
+  text-decoration: none;
+}
+
+.inline-form {
+  display: inline;
+}
+
+.link-button {
+  min-height: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.link-button:hover {
+  background: transparent;
+  color: var(--text);
+}
+
+.page {
+  width: min(100% - 32px, 980px);
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.hero {
+  display: grid;
+  align-items: center;
+  min-height: 62vh;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2.4rem, 7vw, 5.6rem);
+  line-height: 0.98;
+  letter-spacing: 0;
+}
+
+.lead {
+  max-width: 720px;
+  color: var(--muted);
+  font-size: 1.2rem;
+  line-height: 1.65;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.button,
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--primary);
+  border-radius: 6px;
+  background: var(--primary);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+  background: var(--primary-dark);
+}
+
+.button.secondary {
+  background: transparent;
+  color: var(--primary);
+}
+
+.auth-panel,
+.dashboard {
+  width: min(100%, 480px);
+  margin: 0 auto;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: 0 18px 50px rgb(39 52 79 / 8%);
+}
+
+.auth-panel.wide {
+  width: min(100%, 720px);
+}
+
+.auth-panel h1,
+.dashboard h1 {
+  font-size: 2rem;
+  line-height: 1.15;
+}
+
+form {
+  display: grid;
+  gap: 18px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--text);
+  font: inherit;
+}
+
+input:focus {
+  border-color: var(--primary);
+  outline: 3px solid rgb(14 124 134 / 18%);
+}
+
+.hint {
+  margin: 0 0 18px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.hint.small {
+  overflow-wrap: anywhere;
+  font-size: 0.84rem;
+}
+
+.alerts {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.alert {
+  padding: 12px 14px;
+  border-radius: 6px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+
+.alert.danger {
+  border-color: rgb(180 35 24 / 35%);
+  color: var(--danger);
+}
+
+.alert.success {
+  border-color: rgb(20 122 63 / 35%);
+  color: var(--success);
+}
+
+.alert.warning {
+  border-color: rgb(148 98 0 / 35%);
+  color: var(--warning);
+}
+
+.alert.info {
+  border-color: rgb(38 98 168 / 35%);
+  color: var(--info);
+}
+
+.security-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.security-card h2,
+.security-card p {
+  margin: 0;
+}
+
+.security-card p {
+  margin-top: 6px;
+  color: var(--muted);
+}
+
+.danger-button {
+  border-color: var(--danger);
+  background: var(--danger);
+}
+
+.secret-box {
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px dashed var(--line);
+  border-radius: 6px;
+  background: #f9fbfd;
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .topbar,
+  .security-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 2.6rem;
+  }
+}
+
